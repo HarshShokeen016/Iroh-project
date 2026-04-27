@@ -1,0 +1,195 @@
+.identity-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.identity-header {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.identity-title {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.identity-subtitle {
+  color: var(--color-text-secondary);
+  font-size: 1.125rem;
+}
+
+.identity-form-card {
+  margin-bottom: 3rem;
+}
+
+.form-row {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-end;
+}
+
+.form-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.select {
+  width: 100%;
+  background-color: var(--color-bg-surface-elevated);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 0.75rem 1rem;
+  color: var(--color-text-primary);
+  font-family: inherit;
+  transition: border-color var(--transition-fast);
+  appearance: none;
+  cursor: pointer;
+}
+
+.select:focus {
+  outline: none;
+  border-color: var(--color-accent-primary);
+}
+
+.identities-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+  gap: 1.5rem;
+}
+
+.identity-card {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+}
+
+.identity-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.identity-chakra-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.75rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: var(--radius-full);
+  background-color: var(--color-bg-surface-elevated);
+  color: var(--color-text-secondary);
+  border: 1px solid var(--color-border);
+}
+
+.identity-statement {
+  font-size: 1.25rem;
+  font-weight: 600;
+  font-family: var(--font-family-serif);
+  line-height: 1.4;
+}
+
+.proof-actions-section {
+  margin-top: auto;
+  border-top: 1px solid var(--color-border);
+  padding-top: 1rem;
+}
+
+.proof-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+}
+
+.proof-input-row {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.proof-input {
+  flex: 1;
+  background-color: var(--color-bg-base);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: 0.5rem 0.75rem;
+  color: var(--color-text-primary);
+  font-size: 0.875rem;
+}
+
+.proof-input:focus {
+  outline: none;
+  border-color: var(--color-accent-primary);
+}
+
+.proof-btn {
+  background-color: var(--color-bg-surface-elevated);
+  border: 1px solid var(--color-border);
+  color: var(--color-text-primary);
+  border-radius: var(--radius-sm);
+  padding: 0 0.75rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.proof-btn:hover {
+  background-color: var(--color-border);
+}
+
+.proof-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-height: 150px;
+  overflow-y: auto;
+}
+
+.proof-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+}
+
+.proof-item-icon {
+  color: var(--color-accent-secondary);
+}
+
+.delete-identity-btn {
+  background: transparent;
+  border: none;
+  color: var(--color-text-tertiary);
+  cursor: pointer;
+  transition: color var(--transition-fast);
+}
+
+.delete-identity-btn:hover {
+  color: var(--color-accent-danger);
+}
+
+/* Chakra colored top border for identity cards */
+.identity-card.root { border-top: 3px solid #e63946; }
+.identity-card.sacral { border-top: 3px solid #f4a261; }
+.identity-card.solar-plexus { border-top: 3px solid #e9c46a; }
+.identity-card.heart { border-top: 3px solid #2a9d8f; }
+.identity-card.throat { border-top: 3px solid #4ea8de; }
+.identity-card.third-eye { border-top: 3px solid #5e60ce; }
+.identity-card.crown { border-top: 3px solid #9d4edd; }
+
+@media (max-width: 768px) {
+  .form-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .identities-grid {
+    grid-template-columns: 1fr;
+  }
+}

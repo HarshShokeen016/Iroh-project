@@ -1,0 +1,80 @@
+.chakra-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.chakra-header {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.chakra-title {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.chakra-subtitle {
+  color: var(--color-text-secondary);
+  font-size: 1.125rem;
+}
+
+.chakra-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.chakra-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  border-left-width: 4px;
+  border-left-style: solid;
+}
+
+/* Chakra specific colors */
+.chakra-card.root { border-left-color: #e63946; }
+.chakra-card.sacral { border-left-color: #f4a261; }
+.chakra-card.solar-plexus { border-left-color: #e9c46a; }
+.chakra-card.heart { border-left-color: #2a9d8f; }
+.chakra-card.throat { border-left-color: #4ea8de; }
+.chakra-card.third-eye { border-left-color: #5e60ce; }
+.chakra-card.crown { border-left-color: #9d4edd; }
+
+.chakra-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.chakra-name {
+  font-size: 1.25rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.chakra-theme {
+  color: var(--color-text-secondary);
+  font-size: 0.875rem;
+}
+
+.chakra-body {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 2rem;
+}
+
+.chakra-slider-area {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+@media (max-width: 768px) {
+  .chakra-body {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}

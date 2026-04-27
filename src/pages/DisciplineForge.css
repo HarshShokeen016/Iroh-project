@@ -1,0 +1,119 @@
+.forge-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.forge-header {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.forge-title {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.forge-subtitle {
+  color: var(--color-text-secondary);
+  font-size: 1.125rem;
+}
+
+.routines-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.routine-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.routine-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.routine-icon {
+  color: var(--color-accent-primary);
+  background-color: var(--color-bg-surface-elevated);
+  padding: 0.5rem;
+  border-radius: var(--radius-md);
+  display: flex;
+}
+
+.routine-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.routine-items {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+  flex: 1;
+}
+
+.routine-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  cursor: pointer;
+}
+
+.routine-checkbox {
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--color-border);
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--transition-fast);
+}
+
+.routine-item.checked .routine-checkbox {
+  background-color: var(--color-accent-primary);
+  border-color: var(--color-accent-primary);
+  color: var(--color-bg-base);
+}
+
+.routine-item.checked .routine-text {
+  text-decoration: line-through;
+  color: var(--color-text-tertiary);
+}
+
+.routine-text {
+  font-size: 0.9375rem;
+  transition: color var(--transition-fast);
+}
+
+.timer-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.5rem;
+  background-color: var(--color-bg-surface-elevated);
+  border-radius: var(--radius-md);
+  margin-bottom: 1.5rem;
+}
+
+.timer-display {
+  font-size: 3rem;
+  font-weight: 700;
+  font-family: monospace;
+  color: var(--color-text-primary);
+  letter-spacing: 2px;
+}
+
+.timer-controls {
+  display: flex;
+  gap: 1rem;
+}
