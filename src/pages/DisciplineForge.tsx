@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { v4 as uuidv4 } from 'uuid';
 import { Play, Pause, RotateCcw, Sunrise, Zap, Shield, Check, CheckCircle } from 'lucide-react';
-import { getRoutineCompletions, saveRoutineCompletion } from '../store/localStorage';
+import { saveRoutineCompletion } from '../store/localStorage';
 import type { RoutineCompletion } from '../types';
 import './DisciplineForge.css';
 
